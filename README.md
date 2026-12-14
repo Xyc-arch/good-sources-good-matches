@@ -54,17 +54,6 @@ scores, rule = gsgm.switch(A, j, fallback=label_overlap, cutoff=0.24)
 
 See `data/README.md` for file formats and `training/README.md` for the GPU pipeline.
 
-## Citation
-
-```bibtex
-@article{xu2026goodsources,
-  title   = {Good Sources or Good Matches: Disentangling Source Quality in Language Model Transfer},
-  author  = {Xu, Yichen and Dai, Shan and Liang, Yuyang and Chan, Tsz Nam and Ma, Chenhao},
-  journal = {arXiv preprint},
-  year    = {2026}
-}
-```
-
 ## License
 
 MIT for our code and data (see `LICENSE`). `third_party/O-LoRA/` keeps its own MIT license. The text and math
