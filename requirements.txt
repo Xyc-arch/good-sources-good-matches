@@ -1,0 +1,6 @@
+# method and reproduction (CPU)
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+pytest>=7
+# GPU training and scoring (training/ only): torch, transformers, peft, deepspeed, vllm

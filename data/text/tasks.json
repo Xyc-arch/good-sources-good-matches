@@ -1,0 +1,188 @@
+{
+ "tasks": [
+  "yelp",
+  "amazon",
+  "MNLI",
+  "CB",
+  "COPA",
+  "QQP",
+  "RTE",
+  "IMDB",
+  "SST-2",
+  "dbpedia",
+  "agnews",
+  "yahoo",
+  "MultiRC",
+  "BoolQA",
+  "WiC"
+ ],
+ "labels": {
+  "yelp": [
+   "negative",
+   "neutral",
+   "positive",
+   "very negative",
+   "very positive"
+  ],
+  "amazon": [
+   "negative",
+   "neutral",
+   "positive",
+   "very negative",
+   "very positive"
+  ],
+  "MNLI": [
+   "-",
+   "contradiction",
+   "entailment",
+   "neutral"
+  ],
+  "CB": [
+   "contradiction",
+   "entailment",
+   "neutral"
+  ],
+  "COPA": [
+   "A",
+   "B"
+  ],
+  "QQP": [
+   "False",
+   "True"
+  ],
+  "RTE": [
+   "contradiction",
+   "entailment"
+  ],
+  "IMDB": [
+   "Bad",
+   "Good"
+  ],
+  "SST-2": [
+   "Bad",
+   "Good"
+  ],
+  "dbpedia": [
+   "Album",
+   "Animal",
+   "Artist",
+   "Athlete",
+   "Building",
+   "Company",
+   "Educational Institution",
+   "Film",
+   "Mean of Transportation",
+   "Natural Place",
+   "Office Holder",
+   "Plant",
+   "Village",
+   "Written Work"
+  ],
+  "agnews": [
+   "Business",
+   "Science or Technology",
+   "Sports",
+   "World"
+  ],
+  "yahoo": [
+   "Business & Finance",
+   "Computers & Internet",
+   "Education & Reference",
+   "Entertainment & Music",
+   "Family & Relationships",
+   "Health",
+   "Politics & Government",
+   "Science & Mathematics",
+   "Society & Culture",
+   "Sports"
+  ],
+  "MultiRC": [
+   "False",
+   "True"
+  ],
+  "BoolQA": [
+   "False",
+   "True"
+  ],
+  "WiC": [
+   "False",
+   "True"
+  ]
+ },
+ "instructions": {
+  "yelp": "What is the sentiment of the following paragraph? Choose one from the option.\nOption: very negative, negative, neutral, positive, very positive \n{0}\nAnswer:",
+  "amazon": "What is the sentiment of the following paragraph? Choose one from the option.\nOption: very negative, negative, neutral, positive, very positive \n{0}\nAnswer:",
+  "MNLI": "What is the logical relationship between the \"sentence 1\" and the \"sentence 2\"? Choose one from the option.\nOption: neutral, entailment, contradiction \n{0}\nAnswer:",
+  "CB": "What is the logical relationship between the \"sentence 1\" and the \"sentence 2\"? Choose one from the option.\nOption: entailment, contradiction, neutral \n{0}\nAnswer:",
+  "COPA": "{0}\nAnswer:",
+  "QQP": "Whether the \"first sentence\" and the \"second sentence\" have the same meaning? Choose one from the option.\nOption: False, True \n{0}\nAnswer:",
+  "RTE": "What is the logical relationship between the \"sentence 1\" and the \"sentence 2\"? Choose one from the option.\nOption: contradiction, entailment \n{0}\nAnswer:",
+  "IMDB": "What is the sentiment of the following paragraph? Choose one from the option.\nOption: Good, Bad \n{0}\nAnswer:",
+  "SST-2": "What is the sentiment of the following paragraph? Choose one from the option.\nOption: Good, Bad \n{0}\nAnswer:",
+  "dbpedia": "What is the topic of the following paragraph? Choose one from the option.\nOption: Company, Educational Institution, Artist, Athlete, Office Holder, Mean of Transportation, Building, Natural Place, Village, Animal, Plant, Album, Film, Written Work \n{0}\nAnswer:",
+  "agnews": "What is the topic of the following paragraph? Choose one from the option.\nOption: World, Sports, Business, Science or Technology \n{0}\nAnswer:",
+  "yahoo": "What is the topic of the following paragraph? Choose one from the option.\nOption: Society & Culture, Science & Mathematics, Health, Education & Reference, Computers & Internet, Sports, Business & Finance, Entertainment & Music, Family & Relationships, Politics & Government \n{0}\nAnswer:",
+  "MultiRC": "According to the following passage and question, is the candidate answer true or false? Choose one from the option.\nOption: False, True \n{0}\nAnswer:",
+  "BoolQA": "According to the following passage, is the question true or false? Choose one from the option.\nOption: True, False \n{0}\nAnswer:",
+  "WiC": "Given a word and two sentences, whether the word is used with the same sense in both sentence? Choose one from the option.\nOption: True, False \n{0}\nAnswer:"
+ },
+ "train_size": {
+  "yelp": 5000.0,
+  "amazon": 5000.0,
+  "MNLI": 3000.0,
+  "CB": 250.0,
+  "COPA": 400.0,
+  "QQP": 2000.0,
+  "RTE": 2000.0,
+  "IMDB": 2000.0,
+  "SST-2": 2000.0,
+  "dbpedia": 14000.0,
+  "agnews": 4000.0,
+  "yahoo": 10000.0,
+  "MultiRC": 2000.0,
+  "BoolQA": 2000.0,
+  "WiC": 2000.0
+ },
+ "mean_example_chars": {
+  "yelp": 728.962,
+  "amazon": 468.272,
+  "MNLI": 200.628,
+  "CB": 353.2,
+  "COPA": 160.0825,
+  "QQP": 150.004,
+  "RTE": 356.696,
+  "IMDB": 1356.438,
+  "SST-2": 59.646,
+  "dbpedia": 319.626,
+  "agnews": 249.582,
+  "yahoo": 569.94,
+  "MultiRC": 1670.894,
+  "BoolQA": 666.27,
+  "WiC": 89.702
+ },
+ "families": {
+  "sentiment": [
+   "yelp",
+   "amazon",
+   "IMDB",
+   "SST-2"
+  ],
+  "inference": [
+   "MNLI",
+   "CB",
+   "RTE"
+  ],
+  "topic": [
+   "dbpedia",
+   "agnews",
+   "yahoo"
+  ],
+  "other": [
+   "QQP",
+   "MultiRC",
+   "BoolQA",
+   "WiC",
+   "COPA"
+  ]
+ }
+}
